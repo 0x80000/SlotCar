@@ -1,6 +1,6 @@
 # SlotClub
 
-Ein Slotcar-Rennspiel im 3D-Kinderzimmer für ein bis vier Personen am selben Gerät. Baut eure eigene Bahn, legt Hindernisse aus und fahrt in der Garage euren Lieblingswagen an den Start.
+Ein Slotcar-Rennspiel im 3D-Kinderzimmer für ein bis vier Personen am selben Gerät. Baut eure eigene Bahn, legt Hindernisse aus und wählt in der Garage euren Lieblingswagen.
 
 **[Im Browser spielen](https://0x80000.github.io/SlotCar/)** · [Spiel für unterwegs herunterladen](https://github.com/0x80000/SlotCar/raw/refs/heads/main/SlotClub.html)
 
@@ -63,7 +63,9 @@ Eigene Strecken und Einstellungen liegen im lokalen Speicher des Browsers. Für 
 
 ## Entwicklung
 
-Zum Spielen genügt die fertige HTML-Datei. Der Build erstellt die identischen Dateien `SlotClub.html` und `docs/index.html`. GitHub Pages kann direkt den Ordner `/docs` auf `main` veröffentlichen. Um den Quellcode zu bearbeiten, im Projektordner mit Node.js und npm die folgenden Befehle ausführen.
+Zum Spielen genügt die fertige HTML-Datei. Der Build erstellt die identischen Dateien `SlotClub.html` und `docs/index.html`. GitHub Pages veröffentlicht den Inhalt des Branches `gh-pages`. Für ein Update die getestete `docs/index.html` als `index.html` im Stammverzeichnis von `gh-pages` einchecken und `.nojekyll` beibehalten. Änderungen an `main` allein ändern die laufende Website nicht.
+
+Um den Quellcode zu bearbeiten, im Projektordner mit Node.js und npm die folgenden Befehle ausführen.
 
 ```powershell
 npm.cmd ci
