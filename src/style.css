@@ -272,3 +272,74 @@ body:has(#editor.building) :is(header,#menu){visibility:hidden}
   #drivers{bottom:4px}
   #dialog{font-size:12px}
 }
+
+/* Mobile Edition: touch-first controls, without changing keyboard or gamepad logic. */
+@media (pointer:coarse) and (max-width:1100px), (max-width:600px), (max-height:520px) and (orientation:landscape) {
+  :root{--pad:8px}
+  header{top:max(8px,env(safe-area-inset-top));left:max(8px,env(safe-area-inset-left));right:max(8px,env(safe-area-inset-right))}
+  #actions{gap:4px}
+  #actions .round,#actions #garage{width:38px;height:38px;min-width:38px}
+  #actions .round svg,#actions #garage svg{width:19px;height:19px}
+  #menu,#drivers{width:calc(100% - max(10px,env(safe-area-inset-left)) - max(10px,env(safe-area-inset-right)));bottom:max(8px,env(safe-area-inset-bottom))}
+  #menu .opt{min-height:44px}
+  #menu .action{min-height:44px}
+  #dialog{max-height:calc(100dvh - 24px);overscroll-behavior:contain}
+  #drivers{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;font-size:12px}
+  #drivers .driver:not(.cpu){grid-column:span 2;padding:6px;border-radius:12px;order:1}
+  #drivers:has(.driver:nth-child(2).cpu) .driver:not(.cpu){grid-column:1/-1}
+  #drivers .cpu{grid-column:span 1;padding:4px;border-top-width:3px;border-radius:8px;order:0}
+  #drivers .cpu .who{gap:3px}
+  #drivers .cpu .who strong{font-size:11px;overflow:hidden;text-overflow:ellipsis}
+  #drivers .cpu .lap,#drivers .cpu .meter,#drivers .cpu .telemetry{display:none}
+  #drivers .driver:not(.cpu) .who strong{font-size:15px}
+  #drivers .driver:not(.cpu) .controls{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:6px;padding-top:5px}
+  #drivers .pedal{width:100%;height:56px;min-width:0;font:700 15px/1 barlow,sans-serif;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;transform:none}
+  #drivers .pedal kbd{display:none}
+  #drivers .pedal:first-child{background:#17694f;color:#fff}
+  #drivers .pedal:nth-child(2){background:#713c40;color:#fff}
+  #drivers .pedal:first-child.pressed{background:#27af7d;box-shadow:inset 0 0 0 2px #adffe0}
+  #drivers .pedal:nth-child(2).pressed{background:#d93532}
+  #drivers .pedal:nth-child(3).pressed{background:#007caf}
+  #drivers .pedal:active{transform:none}
+  #drivers .telemetry span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #workshop{width:calc(100vw - 12px);max-height:calc(100dvh - 16px)}
+  #workshop .toolbar button,#partsTop button{min-height:38px}
+  #stock button{touch-action:none}
+}
+@media (max-width:600px) and (orientation:portrait){
+  header{grid-template-columns:minmax(0,1fr) auto;gap:4px}
+  #brand{width:clamp(82px,26vw,125px)}
+  #actions{grid-column:2;gap:3px}
+  #actions .round,#actions #garage{width:clamp(29px,9vw,38px);height:clamp(29px,9vw,38px);min-width:0}
+  #picker,#timing{top:48px}
+  #menu{font-size:12px;max-width:none;gap:6px}
+  #menu .opt{padding:5px 3px;gap:3px}
+  #menu .opt b{font-size:13px}
+  #menu .opt small{letter-spacing:0;font-size:9px}
+  #menu .action{font-size:16px}
+  #menu #play{font-size:18px}
+  #drivers .driver:not(.cpu){padding:5px}
+  #drivers .pedal{font-size:clamp(11px,3.3vw,15px);height:54px}
+  #drivers:has(.driver:nth-child(2).cpu) .pedal{height:66px;font-size:17px}
+  #drivers:has(.driver:nth-child(3):not(.cpu)) .pedal{height:44px}
+  #drivers:has(.driver:nth-child(3):not(.cpu)) .meter{margin:2px 0}
+  #drivers:has(.driver:nth-child(3):not(.cpu)) .telemetry{font-size:10px}
+  #drivers:has(.driver:nth-child(3):not(.cpu)) .cpu{display:none}
+  #countdown span{white-space:normal;max-width:80vw}
+  #partsTop,#shelf{max-width:calc(100vw - 12px);width:calc(100vw - 12px)}
+}
+@media (max-height:520px) and (orientation:landscape){
+  #drivers{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;max-width:840px}
+  #drivers .cpu{display:none}
+  #drivers .driver:not(.cpu){grid-column:span 1;padding:4px 6px}
+  #drivers:has(.driver:nth-child(2).cpu) .driver:not(.cpu){grid-column:2/4}
+  #drivers:has(.driver:nth-child(3).cpu):not(:has(.driver:nth-child(2).cpu)) .driver:not(.cpu){grid-column:span 2}
+  #drivers .driver:not(.cpu) .controls{gap:4px;padding-top:3px}
+  #drivers .pedal{height:44px;font-size:clamp(10px,1.8vw,15px)}
+  #drivers .meter{margin:2px 0}
+  #drivers .telemetry{font-size:10px}
+  #drivers .driver:not(.cpu) .who strong{font-size:12px}
+  #drivers .driver:not(.cpu) .lap{font-size:10px}
+  #menu{max-width:calc(100vw - 20px)}
+  #workshop{height:calc(100dvh - 12px)}
+}
