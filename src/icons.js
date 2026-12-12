@@ -1,0 +1,30 @@
+// Small, self-contained line symbols for the instrument panel.
+const paths={
+  sound:'<path d="M11 4 5 9H2v6h3l6 5zM15 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/>',
+  mute:'<path d="M11 4 5 9H2v6h3l6 5zM16 9l6 6m0-6-6 6"/>',
+  help:'<circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 1 1 4.7 2.4C12.2 12.5 12 13 12 14m0 3v.1"/>',
+  full:'<path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/>',
+  exit:'<path d="M8 3v5H3m18 0h-5V3m0 18v-5h5M3 16h5v5"/>',
+  left:'<path d="m15 6-6 6 6 6"/>',right:'<path d="m9 6 6 6-6 6"/>',
+  down:'<path d="m6 9 6 6 6-6"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2 20v-1a6 5 0 0 1 6-5h2a6 5 0 0 1 6 5v1m0-15a3.5 3.5 0 0 1 0 6.8M18 14a6 5 0 0 1 4 5v1"/>',
+  gauge:'<path d="M4 19a10 10 0 1 1 16 0zM12 14l5-5M5 13h1m1-5 1 1m4-3v1m6 6h1"/><circle cx="12" cy="14" r="1"/>',
+  laps:'<path d="M3 9a9.5 9.5 0 1 1 .5 7M3 4v5h5"/><path d="M11 16V9c3-2 4.2 1.5 7-.2v4c-2.8 1.8-4-1.6-7 .2" fill="currentColor" stroke-width="1.1"/>',
+  pause:'<path stroke-width="4" d="M8 5v14m8-14v14"/>',
+  play:'<path d="M6 4v16l13-8z" fill="currentColor"/>',
+  clock:'<circle cx="12" cy="14" r="8"/><path d="M12 10v4l3 2M10 2h4M12 2v3M20 6l-2 2"/>',
+  pen:'<path d="m3 16 13-13a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L8 21l-6 1zM14 5l5 5M3 16l5 5M2 22l3-1-2-2z"/>',
+  build:'<path d="M6.5 3.5A5.2 5.2 0 0 0 13 10l8 8a2.1 2.1 0 0 1-3 3l-8-8A5.2 5.2 0 0 1 3.5 6.5L7 10l3-3z"/><path d="m15 7 4-4 2 2-4 4m-9 7-5 5"/>',
+  flag:'<path d="m2 22 3.2-19c5-3 11 4 17 .7L20 16c-6 3.1-11.4-3.8-17-.5" stroke-width="1.7"/><path stroke="none" fill="currentColor" fill-rule="evenodd" d="m5 3 4-.3-.7 4 4.2 1.1.7-4 4.5.8-.8 4.1 4.4-.2-.7 4-4.4.3.8-4.1-4.5-.9-.7 4.1-4.2-1 .7-4-4.1.2zM3.5 11.5l4.1-.6-.7 4.1-4.1.4zm8.3.4 4.4.9-.7 4-4.4-1z"/>',
+  close:'<path d="M6 6l12 12M6 18 18 6"/>',
+  undo:'<path d="M4 10h10a6 6 0 0 1 0 12h-2M9 5l-5 5 5 5" transform="translate(0 -2)"/>',
+  plus:'<path d="M4 12h16M12 4v16"/>',
+  trash:'<path d="M3 6h18m-12 0V3h6v3m-10 0 1 15h12l1-15m-9 4v7m4-7v7"/>',
+  loop:'<path d="M2 20c13 0 17-5 17-10a7 7 0 0 0-14 0c0 5 4 10 17 10"/>',
+  check:'<path d="m4 12 5 5L20 6"/>',
+  home:'<path d="m2 11 10-9 10 9M5 9v12h5v-7h4v7h5V9"/>',
+  trophy:'<path d="M6 3h12v5a6 6 0 0 1-12 0zM6 5H2q0 7 6 7m10-7h4q0 7-6 7m-4 2v5m-4 2h8"/>',
+  pointer:'<path d="m4 3 6 18 3-8 8-3z"/>',
+  keyboard:'<rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M6 12h.1m3.9 0h.1m3.9 0h.1m3.9 0h.1M8 15h8"/>'
+}
+export const icon=(name,size=22)=>`<svg aria-hidden="true" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${paths[name]}</svg>`
