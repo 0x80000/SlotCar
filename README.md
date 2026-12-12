@@ -61,6 +61,14 @@ Greift im Hauptmenü oder im Rennen mit der linken Maustaste ein Spielzeug und l
 
 Eigene Strecken und Einstellungen liegen im lokalen Speicher des Browsers. Für denselben Spielstand die Datei am selben Ort und im selben Browserprofil öffnen. Ein privates Fenster oder das Löschen der Browserdaten kann den Spielstand entfernen.
 
+## Lizenz
+
+Die nächste Veröffentlichung (SlotClub 1.1 / Mobile Edition) wird, soweit eigene Rechte bestehen, unter der [PolyForm Noncommercial License 1.0.0](./LICENSE) angeboten. Nichtkommerzielle Nutzung, Weiterentwicklung und Weitergabe sind nach deren Bedingungen möglich. Für kommerzielle Nutzung der neu lizenzierten Bestandteile ist eine gesonderte Erlaubnis erforderlich; Anfragen über das GitHub-Repository.
+
+Die bereits veröffentlichte Version 1.0 bleibt unter [MIT](./LICENSE-MIT-1.0.0) verfügbar: [historischer Quellstand](https://github.com/0x80000/SlotCar/tree/56a439b2470f0a5595b1bc74bcbd57463a4ad6f1). Bereits erteilte MIT-Rechte bleiben unberührt. Die mitgelieferten Bibliotheken und Schriftarten behalten ihre jeweiligen Lizenzen; ihre Lizenztexte werden beim Build in die HTML-Datei eingebettet.
+
+**Hinweis zum Entwicklungsbranch:** Die eingecheckten HTML-Bundles sind bis zum nächsten geprüften Build weiterhin die alte MIT-Version. Erst mit der fertiggestellten Mobile Edition neu bauen, testen und auf GitHub Pages veröffentlichen.
+
 ## Entwicklung
 
 Zum Spielen genügt die fertige HTML-Datei. Der Build erstellt die identischen Dateien `SlotClub.html` und `docs/index.html`. GitHub Pages veröffentlicht den Inhalt des Branches `gh-pages`. Für ein Update die getestete `docs/index.html` als `index.html` im Stammverzeichnis von `gh-pages` einchecken und `.nojekyll` beibehalten. Änderungen an `main` allein ändern die laufende Website nicht.
