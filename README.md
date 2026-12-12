@@ -1,4 +1,4 @@
-# SlotClub
+# SlotClub 1.1 – Mobile Edition
 
 Ein Slotcar-Rennspiel im 3D-Kinderzimmer für ein bis vier Personen am selben Gerät. Baut eure eigene Bahn, legt Hindernisse aus und wählt in der Garage euren Lieblingswagen.
 
@@ -13,6 +13,10 @@ Zum Spielen ist kein Konto erforderlich. Strecken und Einstellungen bleiben im j
 ## Ein Rennen starten
 
 Oben mit den Pfeilen durch die vier Vorlagen und eure eigenen Strecken blättern. Ein Klick auf den Streckennamen öffnet die Liste. Unten wählt ihr die Anzahl der Menschen am selben Gerät, die Schwierigkeit und die Rundenzahl. Der Computer übernimmt alle freien Spuren.
+
+## Auf dem Smartphone spielen
+
+Gas, Bremse und Turbo sind als große Touchflächen ausgeführt. Haltet Gas gedrückt und betätigt Turbo mit einem zweiten Finger. Hoch- und Querformat werden unterstützt; für mehr Überblick über die Strecke empfiehlt sich das Querformat. Tastatur und Gamepad bleiben wie bisher nutzbar.
 
 ## Zwei Spieler an einem Stadia-Controller
 
@@ -60,6 +64,12 @@ Greift im Hauptmenü oder im Rennen mit der linken Maustaste ein Spielzeug und l
 5. Gebt der Strecke einen Namen und wählt **Speichern**. Sobald sie fahrbereit ist, könnt ihr direkt darauf starten.
 
 Eigene Strecken und Einstellungen liegen im lokalen Speicher des Browsers. Für denselben Spielstand die Datei am selben Ort und im selben Browserprofil öffnen. Ein privates Fenster oder das Löschen der Browserdaten kann den Spielstand entfernen.
+
+## Lizenz
+
+SlotClub 1.1 (Mobile Edition) wird, soweit eigene Rechte bestehen, unter der [PolyForm Noncommercial License 1.0.0](./LICENSE) angeboten. Nichtkommerzielle Nutzung, Weiterentwicklung und Weitergabe sind nach deren Bedingungen möglich. Für kommerzielle Nutzung der neu lizenzierten Bestandteile ist eine gesonderte Erlaubnis erforderlich; Anfragen über das GitHub-Repository.
+
+Die bereits veröffentlichte Version 1.0 bleibt unter [MIT](./LICENSE-MIT-1.0.0) verfügbar: [historischer Quellstand](https://github.com/0x80000/SlotCar/tree/56a439b2470f0a5595b1bc74bcbd57463a4ad6f1). Bereits erteilte MIT-Rechte bleiben unberührt. Die mitgelieferten Bibliotheken und Schriftarten behalten ihre jeweiligen Lizenzen; ihre Lizenztexte werden beim Build in die HTML-Datei eingebettet.
 
 ## Entwicklung
 
